@@ -1,0 +1,26 @@
+{
+  "models": {
+    "ticket_enrichment": {
+      "provider": "groq",
+      "model": "llama-3.3-70b-versatile",
+      "reason": "Fast, free, good at analysis. Small prompt = low token usage."
+    },
+    "repo_detection": {
+      "provider": "groq",
+      "model": "llama-3.3-70b-versatile",
+      "reason": "Simple classification task, speed matters more than depth."
+    },
+    "coding": {
+      "provider": "ollama",
+      "model": "qwen2.5-coder:14b",
+      "reason": "Local, free, good coding ability. Via aider for file editing.",
+      "fallback": "groq/llama-3.3-70b-versatile"
+    },
+    "code_review": {
+      "provider": "ollama",
+      "model": "qwen2.5-coder:14b",
+      "reason": "Can read diffs well. Local = no cost for large diffs.",
+      "fallback": "groq/llama-3.3-70b-versatile"
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "project_key": "PROJ",
+  "transitions": {
+    "in_progress": "21",
+    "in_review": "31",
+    "done": "41"
+  },
+  "ai_dev_account_id": "557058:xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx"
+}

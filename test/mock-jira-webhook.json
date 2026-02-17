@@ -1,0 +1,39 @@
+{
+  "webhookEvent": "jira:issue_updated",
+  "timestamp": 1700000000000,
+  "changelog": {
+    "id": "12345",
+    "items": [
+      {
+        "field": "assignee",
+        "fieldtype": "jira",
+        "from": null,
+        "fromString": null,
+        "to": "YOUR_AI_DEV_ACCOUNT_ID",
+        "toString": "AI Developer"
+      }
+    ]
+  },
+  "issue": {
+    "id": "10001",
+    "key": "PROJ-1",
+    "self": "https://your-domain.atlassian.net/rest/api/3/issue/10001",
+    "fields": {
+      "summary": "Add a welcome message to the README file",
+      "description": "Add a friendly welcome message at the top of README.md. It should include the project name and a brief one-liner about what the project does.",
+      "issuetype": {
+        "name": "Task"
+      },
+      "project": {
+        "key": "PROJ"
+      },
+      "priority": {
+        "name": "Low"
+      },
+      "labels": [],
+      "status": {
+        "name": "To Do"
+      }
+    }
+  }
+}
